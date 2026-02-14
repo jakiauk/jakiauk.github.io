@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Automation Engineer | Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #1a1a1a;
+            color: #f5f5f5;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header Section */
+        header {
+            background: linear-gradient(135deg, #2c2c2c 0%, #1a1a1a 100%);
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 3px solid #8b6f47;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+
+        header h2 {
+            font-size: 1.5em;
+            color: #c4a574;
+            margin-bottom: 15px;
+        }
+
+        .tagline {
+            font-size: 1.1em;
+            color: #b8b8b8;
+            max-width: 800px;
+            margin: 20px auto;
+        }
+
+        .header-badges {
+            margin-top: 25px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            background-color: #8b6f47;
+            color: #fff;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: 600;
+        }
+
+        /* About Section */
+        .about-section {
+            background-color: #242424;
+            padding: 50px 20px;
+            margin: 30px 0;
+            border-radius: 10px;
+            border-left: 5px solid #8b6f47;
+        }
+
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .about-section h3 {
+            font-size: 2em;
+            margin-bottom: 20px;
+            color: #c4a574;
+        }
+
+        .about-section p {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #d0d0d0;
+            margin-bottom: 15px;
+        }
+
+        .credentials {
+            display: flex;
+            gap: 30px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        .credential-item {
+            flex: 1;
+            min-width: 250px;
+            background-color: #1a1a1a;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #8b6f47;
+        }
+
+        .credential-item h4 {
+            color: #c4a574;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        .credential-item p {
+            font-size: 1em;
+            color: #b8b8b8;
+        }
+
+        /* Projects Section */
+        .projects-section {
+            padding: 50px 20px;
+        }
+
+        .projects-section h3 {
+            font-size: 2em;
+            text-align: center;
+            margin-bottom: 40px;
+            color: #c4a574;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .project-card {
+            background-color: #242424;
+            padding: 30px;
+            border-radius: 10px;
+            border: 2px solid #333;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .project-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, #8b6f47, #c4a574);
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: #8b6f47;
+            box-shadow: 0 10px 30px rgba(139, 111, 71, 0.3);
+        }
+
+        .project-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .project-card h4 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            color: #ffffff;
+        }
+
+        .project-card p {
+            color: #b8b8b8;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .tag {
+            background-color: #1a1a1a;
+            color: #c4a574;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.85em;
+            border: 1px solid #8b6f47;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #8b6f47 0%, #6b5435 100%);
+            padding: 60px 20px;
+            text-align: center;
+            margin: 50px 0;
+            border-radius: 10px;
+        }
+
+        .cta-section h3 {
+            font-size: 2em;
+            margin-bottom: 20px;
+            color: #ffffff;
+        }
+
+        .cta-section p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+            color: #f5f5f5;
+        }
+
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 15px 40px;
+            font-size: 1.1em;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 600;
+        }
+
+        .btn-primary {
+            background-color: #ffffff;
+            color: #8b6f47;
+        }
+
+        .btn-primary:hover {
+            background-color: #f0f0f0;
+            transform: scale(1.05);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: #ffffff;
+            border: 2px solid #ffffff;
+        }
+
+        .btn-secondary:hover {
+            background-color: #ffffff;
+            color: #8b6f47;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background-color: #242424;
+            padding: 50px 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        .contact-section h3 {
+            font-size: 2em;
+            text-align: center;
+            margin-bottom: 40px;
+            color: #c4a574;
+        }
+
+        .contact-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            margin-bottom: 8px;
+            color: #c4a574;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            padding: 12px;
+            background-color: #1a1a1a;
+            border: 1px solid #8b6f47;
+            border-radius: 5px;
+            color: #f5f5f5;
+            font-size: 1em;
+            font-family: inherit;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #c4a574;
+            box-shadow: 0 0 10px rgba(196, 165, 116, 0.3);
+        }
+
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            background-color: #8b6f47;
+            color: #ffffff;
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+
+        .submit-btn:hover {
+            background-color: #6b5435;
+            transform: translateY(-2px);
+        }
+
+        #formMessage {
+            text-align: center;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 20px;
+            display: none;
+        }
+
+        #formMessage.success {
+            background-color: #4a7c59;
+            color: #ffffff;
+        }
+
+        #formMessage.error {
+            background-color: #7c4a4a;
+            color: #ffffff;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1a1a1a;
+            padding: 30px 20px;
+            text-align: center;
+            border-top: 3px solid #8b6f47;
+        }
+
+        footer p {
+            color: #b8b8b8;
+            font-size: 0.9em;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            header h2 {
+                font-size: 1.2em;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .credentials {
+                flex-direction: column;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>AI Automation Engineer</h1>
+        <h2>Software Developer & Machine Learning Specialist</h2>
+        <p class="tagline">Transforming business processes with intelligent automation solutions. Master's degree in AI & Machine Learning. Based in London, UK.</p>
+        <div class="header-badges">
+            <span class="badge">AI & ML Expert</span>
+            <span class="badge">Software Development</span>
+            <span class="badge">Process Automation</span>
+            <span class="badge">London, UK</span>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- About Section -->
+        <section class="about-section">
+            <div class="about-content">
+                <h3>About Me</h3>
+                <p>I'm a dedicated AI Automation Engineer and Software Developer with a Master's degree in Artificial Intelligence and Machine Learning. I specialize in creating intelligent automation solutions that streamline business processes, enhance productivity, and drive data-driven decision-making.</p>
+                <p>With expertise in natural language processing, computer vision, and machine learning algorithms, I transform complex business challenges into elegant, automated solutions that deliver measurable results.</p>
+                
+                <div class="credentials">
+                    <div class="credential-item">
+                        <h4>🎓 Education</h4>
+                        <p>Master's Degree in AI & Machine Learning</p>
+                    </div>
+                    <div class="credential-item">
+                        <h4>📍 Location</h4>
+                        <p>London, United Kingdom</p>
+                    </div>
+                    <div class="credential-item">
+                        <h4>💼 Focus</h4>
+                        <p>AI Automation & Intelligent Systems</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section">
+            <h3>Featured Projects & Solutions</h3>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h4>🤖 AI Knowledge-Based Chatbot</h4>
+                    <p>Intelligent conversational AI systems that provide instant, accurate responses to customer queries. Trained on your business knowledge base to deliver 24/7 support with natural language understanding.</p>
+                    <div class="project-tags">
+                        <span class="tag">NLP</span>
+                        <span class="tag">Customer Support</span>
+                        <span class="tag">RAG</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h4>🖼️ Image-to-Text Data Retrieval</h4>
+                    <p>Advanced OCR and computer vision system that extracts structured data from images, invoices, and documents. Automates data entry and reduces manual processing time by up to 90%.</p>
+                    <div class="project-tags">
+                        <span class="tag">Computer Vision</span>
+                        <span class="tag">OCR</span>
+                        <span class="tag">Data Extraction</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h4>📄 Document Summarisation Engine</h4>
+                    <p>AI-powered summarisation tool that condenses lengthy documents into concise, actionable insights. Perfect for legal documents, research papers, and business reports.</p>
+                    <div class="project-tags">
+                        <span class="tag">NLP</span>
+                        <span class="tag">Text Analysis</span>
+                        <span class="tag">Summarisation</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h4>✉️ Email Auto-Draft Assistant</h4>
+                    <p>Intelligent email drafting system that generates professional, context-aware responses. Learns your writing style and saves hours of communication time.</p>
+                    <div class="project-tags">
+                        <span class="tag">NLP</span>
+                        <span class="tag">Automation</span>
+                        <span class="tag">Productivity</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h4>⭐ Google Review Sentiment Analyzer</h4>
+                    <p>Real-time sentiment analysis of customer reviews. Identifies trends, concerns, and opportunities from Google Reviews to inform business strategy.</p>
+                    <div class="project-tags">
+                        <span class="tag">Sentiment Analysis</span>
+                        <span class="tag">Business Intelligence</span>
+                        <span class="tag">API Integration</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h4>🗺️ Google Maps Lead Generation</h4>
+                    <p>Automated lead generation tool that extracts business information from Google Maps. Builds targeted prospect lists with contact details and business insights.</p>
+                    <div class="project-tags">
+                        <span class="tag">Web Scraping</span>
+                        <span class="tag">Lead Generation</span>
+                        <span class="tag">Sales Automation</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h4>📚 AI Lesson Plan Generator</h4>
+                    <p>Educational AI tool that creates customized lesson plans based on curriculum requirements, learning objectives, and student needs. Saves educators hours of planning time.</p>
+                    <div class="project-tags">
+                        <span class="tag">Education Tech</span>
+                        <span class="tag">Content Generation</span>
+                        <span class="tag">Curriculum Design</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h4>📝 Online Mock Exam & Evaluation</h4>
+                    <p>Comprehensive AI-powered assessment platform that creates, administers, and grades mock exams. Provides instant feedback and detailed performance analytics.</p>
+                    <div class="project-tags">
+                        <span class="tag">Assessment</span>
+                        <span class="tag">Grading Automation</span>
+                        <span class="tag">Analytics</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <h3>Ready to Automate Your Business?</h3>
+            <p>Let's discuss how AI automation can transform your operations and drive growth.</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                <a href="https://calendly.com/ukjakia/30min" target="_blank" class="btn btn-secondary">Schedule a Meeting</a>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <h3>Let's Work Together</h3>
+            <div class="contact-content">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="company">Company Name</label>
+                        <input type="text" id="company" name="company">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Project Details *</label>
+                        <textarea id="message" name="message" required placeholder="Tell me about your project and automation needs..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+                <div id="formMessage"></div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 AI Automation Engineer. All rights reserved. | London, UK</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form submission handler
+   
+
+        document.getElementById('contactForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            const formMessage = document.getElementById('formMessage');
+            const submitBtn = document.querySelector('.submit-btn');
+
+            submitBtn.disabled = true;
+            submitBtn.textContent = "Sending...";
+
+            const formData = {
+                name: document.getElementById('name').value.trim(),
+                email: document.getElementById('email').value.trim(),
+                company: document.getElementById('company').value.trim(),
+                message: document.getElementById('message').value.trim()
+            };
+
+            try {
+                const response = await fetch("https://script.google.com/macros/s/AKfycbx-e8FmeghCx5icnEnH3wLwlQ0OEkT4cZqs-hLyak8XlvBReNLzkZkPgq7aob69zgXi/exec", {
+                    method: "POST",
+                    body: JSON.stringify(formData)
+                });
+
+                const result = await response.json();
+
+                if (result.result === "success") {
+                    formMessage.textContent = "Message sent successfully. I will respond within 24 hours.";
+                    formMessage.className = "success";
+                    document.getElementById('contactForm').reset();
+                } else {
+                    throw new Error("Submission failed");
+                }
+
+            } catch (error) {
+                formMessage.textContent = "Something went wrong. Please try again later.";
+                formMessage.className = "error";
+            }
+
+            formMessage.style.display = "block";
+            submitBtn.disabled = false;
+            submitBtn.textContent = "Send Message";
+        });
+
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.project-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
